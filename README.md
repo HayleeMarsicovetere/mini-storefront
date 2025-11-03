@@ -1,6 +1,6 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
 
-## Getting Started
+## Getting Started/ Set up Instructions
 
 First, run the development server:
 
@@ -20,17 +20,22 @@ You can start editing the page by modifying `app/page.js`. The page auto-updates
 
 This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
 
-## Learn More
+## Checklist of Rubric Requirements
+Catalog.jsx: 
+Fetch API data (initial load), shared state for filters + cart, interval stock updates with cleanup
 
-To learn more about Next.js, take a look at the following resources:
+ProductList.jsx: 
+Maps products to cards (key={id})
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+ProductCard.jsx: 
+Disable Add button if out of stock; show “Out of stock”
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+CategoryFilter + PriceFilter: 
+Controlled inputs that update parent state
 
-## Deploy on Vercel
+CartSummary.jsx: 
+Show item count + total price; decrement and reset actions
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+StatusMessage.jsx: 
+Shows correct message based on state (loading, error, or empty)
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
